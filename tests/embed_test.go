@@ -3,6 +3,8 @@ package tests
 import (
 	_ "embed" // wajib import ini
 	"fmt"
+	"io/fs"
+	"os"
 	"testing"
 )
 
@@ -28,6 +30,19 @@ func TestEmbed(t *testing.T) {
 // PASS
 // ok      pzn-belajar-golang-embed/tests  1.054s
 
+
+
+
+//go:embed terakado_butta.jpg
+var logo []byte
+
+func TestByte(t *testing.T){
+	err := os.WriteFile("terakado_butta_embed.jpg", logo, fs.ModePerm)
+	if err != nil {
+		panic(err)
+	}
+
+}
 
 
 

@@ -71,7 +71,9 @@ contoh di file :
 
 
 contoh di file :
-- []()
+- [tests\embed_test.go](tests\embed_test.go)
+- [tests\terakado_butta.jpg](tests\terakado_butta.jpg)
+- [tests\terakado_butta_embed.jpg](tests\terakado_butta_embed.jpg)
 
 ---
 
