@@ -123,12 +123,16 @@ contoh di file :
 
 ## Compile
 ```bash
-go build
+go build # untuk compile
+
+.\pzn-belajar-golang-embed.exe # untuk run/execute hasil build
 ```
 
 
 contoh di file :
-- []()
+- [main.go](main.go)
+- [pzn-belajar-golang-embed.exe](pzn-belajar-golang-embed.exe)
+- [terakado_butta_embed_main.jpg](terakado_butta_embed_main.jpg)
 
 ---
 
