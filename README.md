@@ -87,7 +87,10 @@ contoh di file :
 
 
 contoh di file :
-- []()
+- [tests\embed_test.go](tests\embed_test.go)
+- [tests\assets\r.txt](tests\assets\r.txt)
+- [tests\assets\i.txt](tests\assets\i.txt)
+- [tests\assets\o.txt](tests\assets\o.txt)
 
 
 ---
