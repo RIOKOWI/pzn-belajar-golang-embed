@@ -36,7 +36,7 @@
 ## Embed Package
 - Sejak Golang versi 1.16, terdapat package baru dengan nama embed
 - Package embed adalah fitur baru untuk mempermudah membaca isi file pada saat compile time secara otomatis dimasukkan isi file nya dalam variable
-- https://golang.org/pkg/embed/ 
+- [https://golang.org/pkg/embed/](https://golang.org/pkg/embed/)
 
 ## Cek Versi Golang
 ```bash
@@ -58,7 +58,8 @@ go version
 - Secara otomatis isi file akan dibaca sebagai text dan masukkan ke variable tersebut
 
 contoh di file :
-- []()
+- [tests\version.txt](tests\version.txt)
+- [tests\embed_test.go](tests\embed_test.go)
 
 ---
 
