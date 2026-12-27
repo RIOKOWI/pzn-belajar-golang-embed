@@ -63,4 +63,33 @@ func TestEmbedMultipleFiles(t *testing.T) {
 }
 
 
+// embed semua file txt di foler assets
+//go:embed assets/*.txt
+var path embed.FS // ke dalam variabel path
 
+func TestPathMatcher(t *testing.T) {
+	entries, _ := path.ReadDir("assets") // membaca directory assets
+	for _, entry := range entries { // perulangan
+		if !entry.IsDir() { // cek jika bukan directory
+			fmt.Println(entry.Name()) // tampilkan nama file
+			fill, _ := os.ReadFile("assets/" + entry.Name()) // baca isi file nya
+			fmt.Println("The content is : ", string(fill)) // tampilkan isi file nya
+		}
+	}
+	
+}
+
+// Running tool: C:\Program Files\Go\bin\go.exe test -test.fullpath=true -timeout 30s -run ^TestPathMatcher$ pzn-belajar-golang-embed/tests
+
+// === RUN   TestPathMatcher
+// a.txt
+// The content is :  aaaaaaaaaaaaaaaaaaaaAAAAAAAAAAAAAAAAAAAAAAAAA
+// i.txt
+// The content is :  iiiiiiiiiiiiiiiiiiiiiiiiiIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII
+// o.txt
+// The content is :  oooooooooooooooooooooooooooooOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+// r.txt
+// The content is :  rrrrrrrrrrrrrrrrrrrrrrrrrrRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR
+// --- PASS: TestPathMatcher (0.00s)
+// PASS
+// ok      pzn-belajar-golang-embed/tests  1.125s

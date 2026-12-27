@@ -98,14 +98,18 @@ contoh di file :
 # Path Matcher
 ## Path Matcher
 
-- Selain manual satu per satu, kita bisa mengguakan patch matcher untuk membaca multiple file yang kita inginkan
+- Selain manual satu per satu, kita bisa mengguakan path matcher untuk membaca multiple file yang kita inginkan
 - Ini sangat cocok ketika misal kita punya pola jenis file yang kita inginkan untuk kita baca
 - Caranya, kita perlu menggunakan path matcher seperti pada package function path.Match
 - [https://golang.org/pkg/path/#Match](https://golang.org/pkg/path/#Match)
 
 
 contoh di file :
-- []()
+- [tests\embed_test.go](tests\embed_test.go)
+- [tests\assets\r.txt](tests\assets\r.txt)
+- [tests\assets\i.txt](tests\assets\i.txt)
+- [tests\assets\o.txt](tests\assets\o.txt)
+- [tests\assets\a.txt](tests\assets\a.txt)
 
 ---
 
